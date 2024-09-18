@@ -23,6 +23,8 @@ DecisionBox empowers developers to make high-accuracy decisions within their LLM
 * Ongoing Accuracy Metrics: Track and monitor decision accuracy to ensure your app meets your business objectives.
 * Resource Efficiency: Simplify the data science process with an easy-to-use API, eliminating the need for specialized resources. Spend less time with brittle prompt engineering, more time building amazing apps.
 
+## High Level Developer Walkthrough
+
 1. Install the DecisionBox SDK.
 1. Replace Existing Code: Replace code using OpenAI function calls or structured outputs with simple API calls to DecisionBox wherever you have a critical decision in your app, for which you need accuracy analytics, and improvements over time. Initially we recommend you just instrument your existing decisions from your LLM service, so that you capture a baseline of decision quality, before calling your new Classifer.
 1. Create Task-Specific Model: DecisionBox automatically creates small, task-specific models for each key decision point within your app.
