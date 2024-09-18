@@ -56,10 +56,12 @@ Once you have a Decision Site, you'll want to create a Classifier to automatical
 
 ### If Modifying A Running App
 
-Before you start improving decisions, you probably want to establish a baseline measure for the decision quality which you're getting from your existing function calls.  In this case, you'll want to use the API as the sample instructed to send data to the decision engine, which will use the baseline classifier just created for you.  You'll let the app run, whether this be with production data or synthetic testing, and observe your baseline decision quality performance. 
+Before you start improving decisions, you probably want to establish a baseline measure for the decision quality which you're getting from your existing function calls, so you can measure improvement as you transition to Machine Learning.  In this case, you'll want to use the API to send data to the decision engine, which will use the baseline classifier just created for you.  However you'll leave your function call in place for now.  As the app runs, whether this be with production data or synthetic testing, enough data can be gathered to establish a baseline metric for decision quality. 
 
-You can accept the default Classifier name "baseline" or make the name more descriptive.  To do this, click on the row listing your Decision Site, then List Classifiers, click on Baseline, then Edit.  Once data is being sent, you'll see this under Decisions.
+After creating a new Decision Site, you can accept the default Classifier name "baseline" or make the name more descriptive.  To do this, click on the row listing your Decision Site, then List Classifiers, click on Baseline, then Edit.  Once data is being sent, it will appear under under Decisions.
 
 ### If Creating A New App
 
-If you're creating a new app or decision point in an app, and you're ready to jump into machine learning to drive decision quality, then you can xxx
+If you're creating a new application or a new decision point in any app, and you're ready to jump into machine learning to drive decision quality, then you can call the API to use your Classifier for the decision, and it will automatically be instrumented. In this case your first training run will establish baseline decision quality data.
+
+
