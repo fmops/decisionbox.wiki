@@ -64,4 +64,39 @@ After creating a new Decision Site, you can accept the default Classifier name "
 
 If you're creating a new application or a new decision point in any app, and you're ready to jump into machine learning to drive decision quality, then you can call the API to use your Classifier for the decision, and it will automatically be instrumented. In this case your first training run will establish baseline decision quality data.
 
+## Working With Classifiers
+
+A Decision Site is created with one default Classifier, but you may wish to evolve the classes of output defined over time.  Editing an active Classifier could create complications with regard to analytics trained with a previous version of the Classifier, so a given Classifier cannot be changed once created.   To implement changes, simply create a new Classifier associated with your Decision Site and use it going forward.  
+
+Clicking on a Decision Site will show the number of Classifiers, and which are active at the present time.  To get more detail, click on List Classifiers.  Note the Status and Active fields indicate if a Classifier is ready or currently in use.  On this screen you can Delete a Classifier no longer needed.
+
+To create a new Classifier using the UI, just click New Classifier, name it, and indicate the training parameters if you wish to change the defaults.  Epochs in Machine Learning refer to one pass of Training Data through the algorithm.  Keep in mind that higher numbers may improve quality, but take longer for training to run, which may be more expensive.  
+
+If the Decision Engine has been sent data, and you have labelled the data, eligibility to start a Training run will be noted as the "Train" command appears next to a Classifier on the Classifier listing page.  Of course, training occurs asynchronously, so once you add work to the queue you will receive a confirmation if successfully submitted. 
+
+If the training run is successful, you'll see the Promote command appear.  This means you may push the new model to production anytime you're ready.
+
+To see changes in status for this page, you may need to refresh it.
+
+## Data Labeling 
+
+The power of supervised learning stems from data labelling. You may be in a position to do this yourself, or engage a subject matter expert with domain expertise regarding this type of decision.  Careful data labelling will ensure that your application's decisions continue to improve.  If your Classifier accuracy performance is not trending in the expected manner, you may wish to go back and re-label data, and/or delete outliers. 
+
+Deleting records may be necessary if you see irrelevant data, you notice extraordinary privacy implications, excessive duplicates, or other reasons.  However, it's important to be cautious and generally avoid deleting records.  
+
+Re-labeling may be needed if you notice a labeling error, or you have improved your understanding of the requirement of the decision itself.  Also, real-world data can change over time, which is known as concept drift.  Of course, if you re-label any data the model will not be updated until the next training event. 
+
+## Decision Performance Analytics
+
+On the Classifier Details page, once Training has occurred, you'll see the Last Trained date updated, current accuracy, and other metrics.  Note the graphs on the bottom of the page which indicate Training Loss Trace and Training Accuracy Trace.  
+
+The Loss Trace visualizes the progress of the model's learning over the course of training the model.  A loss function quantifies the difference between the model's predictions and the "truth" as told by data labeling.  Loss will be charted on the y-axis and the x-axis represents time.  A desirable shape is up and to the right.
+
+The bottom graph is the Training Accuracy Trace.  This plots how the accuracy of a model on the training data changes over the training process.  This is your overall indication of the ability of your Decision Site to correctly classify, or make predictions.  Again you'll want to see this steadily improving with more data (over time) as represented on the x-axis.
+
+To inspect the Decision raw data, click on Decisions.  
+
+
+
+
 
