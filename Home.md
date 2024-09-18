@@ -18,10 +18,10 @@ DecisionBox empowers developers to make high-accuracy decisions within their LLM
 
 ## SDK Benefits
 
-* High Accuracy Decisions: Make critical decisions within your app with confidence, knowing they're backed by a robust data science process.
-* Continuous Improvement: As your app gathers more data, DecisionBox models learn and adapt, further enhancing decision accuracy.
-* Ongoing Accuracy Metrics: Track and monitor decision accuracy to ensure your app meets your business objectives.
-* Resource Efficiency: Simplify the data science process with an easy-to-use API, eliminating the need for specialized resources. Spend less time with brittle prompt engineering, more time building amazing apps.
+* **High Accuracy Decisions**: Make critical decisions within your app with confidence, knowing they're backed by a robust data science process.
+* **Continuous Improvement**: As your app gathers more data, DecisionBox models learn and adapt, further enhancing decision accuracy.
+* **Ongoing Accuracy Metrics**: Track and monitor decision accuracy to ensure your app meets your business objectives.
+* **Resource Efficiency**: Simplify the data science process with an easy-to-use API, eliminating the need for specialized resources. Spend less time with brittle prompt engineering, more time building amazing apps.
 
 ## High Level Developer Walkthrough
 
