@@ -4,6 +4,8 @@ We're glad you're here.  Please engage in feedback at https://github.com/fmops/d
 
 For Installation Details, please see the README.md in the repo of the version you're working with.
 
+RESTful API specification at: https://decisionbox.blueteam.ai/swaggerui 
+
 # Product Overview
 
 The purpose of this product is to allow you to radically improve your LLM app so it gets smarter with more data.  Using DecisionBox, you'll be creating machine learning models, task-specific small classifiers to improve decisions and therefore app quality, and training them in minutes, with  no specialized data science skillset needed.  And you'll have data to prove your app is getting better the more it's used.
